@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deltagenixlabware.netlify.app/sitemap.xml
